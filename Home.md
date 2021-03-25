@@ -10,4 +10,5 @@ RF 8- Cadastro de Autor;
 RF 9- Remoção de Autor.
 
 Diagrama de uso:
-![Diagrama de Uso](https://prnt.sc/10viuzz)
+![Diagrama de Uso](file:///D:/User/Desktop/Diagrama%20livraria.png)
+
