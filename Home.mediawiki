@@ -9,6 +9,6 @@ RF 7- Cadastro de capítulos;
 RF 8- Cadastro de Autor;
 RF 9- Remoção de Autor.
 
-Diagrama de uso:
-![Diagrama de Uso](file:///D:/User/Desktop/Diagrama%20livraria.png)
+Diagrama de uso: !https://prnt.sc/10viuzz!
+
 
